@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+
+        {
+            "name": "Worker - Debbuger",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "celery",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "envFile": "/home/danilo/Documentos/Teste sh/teste-vr-program",
+            "args": [
+                "--app",
+                "worker.celery",
+                "worker",
+                "--loglevel=INFO",
+                "--concurrency=1"
+            ],
+            "gevent": true
+        }
+    ]
+}

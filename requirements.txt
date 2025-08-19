@@ -1,0 +1,8 @@
+Flask==2.2.5
+Flask-Cors==3.0.8
+flask-log-request-id==0.10.1
+eventlet==0.30.0
+pytest==8.3.4
+celery==5.5.3
+marshmallow==4.0.0
+redis==6.4.0
